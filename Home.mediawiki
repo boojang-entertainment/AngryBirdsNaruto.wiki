@@ -1,0 +1,3 @@
+= Welcome in the Angry Birds Naruto wiki =
+==Preview==
+To full preview see the Readme.md file in the repo
